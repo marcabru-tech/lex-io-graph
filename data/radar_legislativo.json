@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-23T23:28:07.161654",
+  "ultima_atualizacao": "2026-12-01T01:14:19.742949",
   "temas": {
     "ia": {
       "termos_monitorados": [
@@ -19,7 +19,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172783",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:09.729414",
+          "data_deteccao": "2026-12-01T01:14:23.986270",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -35,7 +35,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172838",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:09.729573",
+          "data_deteccao": "2026-12-01T01:14:23.986396",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -51,7 +51,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172900",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:09.729752",
+          "data_deteccao": "2026-12-01T01:14:23.986506",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -67,7 +67,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174154",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:09.732271",
+          "data_deteccao": "2026-12-01T01:14:23.988282",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -83,7 +83,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174521",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:09.733205",
+          "data_deteccao": "2026-12-01T01:14:23.988924",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -100,7 +100,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:10.862360",
+          "data_deteccao": "2026-12-01T01:14:30.190264",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -115,7 +115,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654170",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:10.862393",
+          "data_deteccao": "2026-12-01T01:14:30.190297",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -130,7 +130,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:10.862414",
+          "data_deteccao": "2026-12-01T01:14:30.190310",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -145,7 +145,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652517",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:10.862433",
+          "data_deteccao": "2026-12-01T01:14:30.190323",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -160,7 +160,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649761",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:10.862458",
+          "data_deteccao": "2026-12-01T01:14:30.190339",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -186,7 +186,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:12.252832",
+          "data_deteccao": "2026-12-01T01:14:31.698604",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -201,7 +201,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655580",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:12.252857",
+          "data_deteccao": "2026-12-01T01:14:31.698625",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -216,7 +216,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655184",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:12.252874",
+          "data_deteccao": "2026-12-01T01:14:31.698639",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -231,7 +231,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654170",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:12.252892",
+          "data_deteccao": "2026-12-01T01:14:31.698650",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -246,7 +246,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652509",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:12.252921",
+          "data_deteccao": "2026-12-01T01:14:31.698663",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -272,7 +272,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173870",
           "termo_busca": "criança adolescente digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:12.884216",
+          "data_deteccao": "2026-12-01T01:14:33.095304",
           "termos_busca": [
             "criança adolescente digital"
           ]
@@ -288,7 +288,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985",
           "termo_busca": "criança adolescente digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:12.889222",
+          "data_deteccao": "2026-12-01T01:14:33.098801",
           "termos_busca": [
             "criança adolescente digital"
           ]
@@ -315,7 +315,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173290",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:14.402090",
+          "data_deteccao": "2026-12-01T01:14:34.561388",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -331,7 +331,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175170",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:14.406227",
+          "data_deteccao": "2026-12-01T01:14:34.564263",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -347,7 +347,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175660",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:14.407476",
+          "data_deteccao": "2026-12-01T01:14:34.565149",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -364,7 +364,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358065",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:15.145089",
+          "data_deteccao": "2026-12-01T01:14:35.312914",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -379,7 +379,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337417",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:15.145117",
+          "data_deteccao": "2026-12-01T01:14:35.312937",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -405,7 +405,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175660",
           "termo_busca": "plataformas de trabalho",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:16.838541",
+          "data_deteccao": "2026-12-01T01:14:37.014335",
           "termos_busca": [
             "plataformas de trabalho"
           ]
@@ -443,7 +443,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172786",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:17.327578",
+          "data_deteccao": "2026-12-01T01:14:37.704961",
           "termos_busca": [
             "datacenter"
           ]
@@ -459,7 +459,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175732",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:17.333845",
+          "data_deteccao": "2026-12-01T01:14:37.709356",
           "termos_busca": [
             "datacenter"
           ]
@@ -476,7 +476,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611313",
           "termo_busca": "datacenter",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:18.056327",
+          "data_deteccao": "2026-12-01T01:14:38.473026",
           "termos_busca": [
             "datacenter"
           ]
@@ -491,7 +491,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602249",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:18.056362",
+          "data_deteccao": "2026-12-01T01:14:38.473049",
           "termos_busca": [
             "datacenter"
           ]
@@ -506,7 +506,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:18.056382",
+          "data_deteccao": "2026-12-01T01:14:38.473059",
           "termos_busca": [
             "datacenter"
           ]
@@ -521,7 +521,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641048",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:18.573362",
+          "data_deteccao": "2026-12-01T01:14:39.199962",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -536,7 +536,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641047",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:18.573395",
+          "data_deteccao": "2026-12-01T01:14:39.199989",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -561,7 +561,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481",
           "termo_busca": "mercados digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-09T21:59:24.305780",
+          "data_deteccao": "2026-12-01T01:14:39.928907",
           "termos_busca": [
             "mercados digitais"
           ]
@@ -586,7 +586,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174566",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:19.702199",
+          "data_deteccao": "2026-12-01T01:14:41.321190",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -602,7 +602,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175446",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:19.704267",
+          "data_deteccao": "2026-12-01T01:14:41.322598",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -619,7 +619,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621082",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:20.215028",
+          "data_deteccao": "2026-12-01T01:14:42.200038",
           "termos_busca": [
             "minerais críticos",
             "terras raras"
@@ -635,7 +635,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447259",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:20.215061",
+          "data_deteccao": "2026-12-01T01:14:42.200061",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -650,7 +650,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631129",
           "termo_busca": "terras raras",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:20.840812",
+          "data_deteccao": "2026-12-01T01:14:42.982091",
           "termos_busca": [
             "terras raras"
           ]
@@ -665,7 +665,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618506",
           "termo_busca": "terras raras",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:20.840853",
+          "data_deteccao": "2026-12-01T01:14:42.982122",
           "termos_busca": [
             "terras raras"
           ]
@@ -680,7 +680,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617957",
           "termo_busca": "terras raras",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:20.840883",
+          "data_deteccao": "2026-12-01T01:14:42.982139",
           "termos_busca": [
             "terras raras"
           ]
@@ -705,7 +705,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650116",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:21.576545",
+          "data_deteccao": "2026-12-01T01:14:43.933010",
           "termos_busca": [
             "soberania digital"
           ]
@@ -720,7 +720,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641166",
           "termo_busca": "soberania digital",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:21.576587",
+          "data_deteccao": "2026-12-01T01:14:43.933039",
           "termos_busca": [
             "soberania digital"
           ]
@@ -735,7 +735,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552522",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:21.576607",
+          "data_deteccao": "2026-12-01T01:14:43.933051",
           "termos_busca": [
             "soberania digital"
           ]
@@ -760,7 +760,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172821",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.316197",
+          "data_deteccao": "2026-12-01T01:14:44.694408",
           "termos_busca": [
             "aprova o texto do acordo",
             "Mercosul"
@@ -777,7 +777,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172822",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.316223",
+          "data_deteccao": "2026-12-01T01:14:44.694434",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -793,7 +793,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172823",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.316241",
+          "data_deteccao": "2026-12-01T01:14:44.694446",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -809,7 +809,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174513",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.319879",
+          "data_deteccao": "2026-12-01T01:14:44.696960",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -825,7 +825,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174726",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.320368",
+          "data_deteccao": "2026-12-01T01:14:44.697324",
           "termos_busca": [
             "aprova o texto do acordo",
             "Mercosul"
@@ -842,7 +842,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173375",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.806640",
+          "data_deteccao": "2026-12-01T01:14:45.387997",
           "termos_busca": [
             "Mercosul"
           ]
@@ -858,7 +858,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174727",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.809389",
+          "data_deteccao": "2026-12-01T01:14:45.389892",
           "termos_busca": [
             "Mercosul"
           ]
@@ -874,7 +874,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174759",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:22.809413",
+          "data_deteccao": "2026-12-01T01:14:45.389908",
           "termos_busca": [
             "Mercosul"
           ]
@@ -891,7 +891,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647289",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:23.756220",
+          "data_deteccao": "2026-12-01T01:14:46.145740",
           "termos_busca": [
             "Mercosul"
           ]
@@ -906,7 +906,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630667",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:23.756242",
+          "data_deteccao": "2026-12-01T01:14:46.145759",
           "termos_busca": [
             "Mercosul"
           ]
@@ -921,7 +921,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620905",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-11-23T23:28:23.756259",
+          "data_deteccao": "2026-12-01T01:14:46.145785",
           "termos_busca": [
             "Mercosul"
           ]
@@ -936,7 +936,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324978",
           "termo_busca": "Mercosul",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-11-23T23:28:23.756271",
+          "data_deteccao": "2026-12-01T01:14:46.145794",
           "termos_busca": [
             "Mercosul"
           ]
@@ -1278,10 +1278,10 @@
     }
   },
   "proveniencia": {
-    "coletado_em": "2026-11-23T23:28:07.161654",
+    "coletado_em": "2026-12-01T01:14:19.742949",
     "executor": "github-actions",
-    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/45289035644",
-    "sha256_temas": "f2463a126a0a9495157bd52af35bfa97963f41d01aaa8491c5fdadba956c44cd",
+    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/46551678105",
+    "sha256_temas": "a64bc9cc65120c830596f70e910499070e114de9a54f3fd1a069b3bfd18e954d",
     "fontes": {
       "senado": {
         "estado": "parcial",
@@ -1290,9 +1290,8 @@
       },
       "camara": {
         "estado": "ativa",
-        "itens_coletados": 29,
+        "itens_coletados": 30,
         "temas_herdados_do_snapshot_anterior": [
-          "mercados_digitais",
           "trabalho_digital"
         ]
       },
@@ -1303,52 +1302,6 @@
       }
     }
   },
-  "novidades_detectadas": [
-    {
-      "tema": "ia",
-      "fonte": "Câmara dos Deputados",
-      "sigla": "PL 5928/2026",
-      "ementa": "Institui normas de proteção do trabalhador frente a decisões automatizadas e à vigilância por sistemas de inteligência artificial nas relações de trabalho, disciplina a dispensa coletiva motivada por automação e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
-      "data_deteccao": "2026-11-23T23:28:10.862360",
-      "chave": "PL 5928/2026",
-      "identidades_novas": [
-        [
-          "PL 5928/2026",
-          "camara"
-        ]
-      ]
-    },
-    {
-      "tema": "ia",
-      "fonte": "Câmara dos Deputados",
-      "sigla": "PL 5864/2026",
-      "ementa": "Veda a criação e o uso comercial de réplicas de voz ou de imagem de pessoa natural geradas por inteligência artificial sem autorização expressa do titular e dispõe sobre os deveres dos provedores de aplicações de internet que disponibilizam modelos de geração de voz ou de imagem.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654170",
-      "data_deteccao": "2026-11-23T23:28:10.862393",
-      "chave": "PL 5864/2026",
-      "identidades_novas": [
-        [
-          "PL 5864/2026",
-          "camara"
-        ]
-      ]
-    },
-    {
-      "tema": "dados",
-      "fonte": "Câmara dos Deputados",
-      "sigla": "PL 5928/2026",
-      "ementa": "Institui normas de proteção do trabalhador frente a decisões automatizadas e à vigilância por sistemas de inteligência artificial nas relações de trabalho, disciplina a dispensa coletiva motivada por automação e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
-      "data_deteccao": "2026-11-23T23:28:12.252832",
-      "chave": "PL 5928/2026",
-      "identidades_novas": [
-        [
-          "PL 5928/2026",
-          "camara"
-        ]
-      ]
-    }
-  ],
-  "total_novidades": 3
+  "novidades_detectadas": [],
+  "total_novidades": 0
 }
