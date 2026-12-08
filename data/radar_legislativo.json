@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-01T01:14:19.742949",
+  "ultima_atualizacao": "2026-12-08T01:24:54.524347",
   "temas": {
     "ia": {
       "termos_monitorados": [
@@ -92,6 +92,21 @@
       "camara": [
         {
           "fonte": "Câmara dos Deputados",
+          "id": "2661951",
+          "sigla": "PL 6093/2026",
+          "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
+          "termo_busca": "inteligência artificial",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-08T01:25:27.116584",
+          "termos_busca": [
+            "inteligência artificial"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
           "id": "2658843",
           "sigla": "PL 5928/2026",
           "ementa": "Institui normas de proteção do trabalhador frente a decisões automatizadas e à vigilância por sistemas de inteligência artificial nas relações de trabalho, disciplina a dispensa coletiva motivada por automação e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
@@ -100,7 +115,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:30.190264",
+          "data_deteccao": "2026-12-08T01:25:27.116615",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -115,7 +130,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654170",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:30.190297",
+          "data_deteccao": "2026-12-08T01:25:27.116630",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -130,7 +145,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:30.190310",
+          "data_deteccao": "2026-12-08T01:25:27.116643",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -145,22 +160,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652517",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:30.190323",
-          "termos_busca": [
-            "inteligência artificial"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2649761",
-          "sigla": "PL 5729/2026",
-          "ementa": "Institui a Lei Anticrime Deepfake, estabelece medidas penais, processuais e de investigação destinadas à repressão de fraudes, extorsões e organizações criminosas que utilizem inteligência artificial, deepfakes, clonagem de voz ou manipulação artificial de identidade, dispõe sobre mecanismos de preservação e rastreabilidade de evidências digitais, cria protocolo nacional de resposta emergencial a fraudes tecnológicas e estabelece medidas de bloqueio, recuperação e perda de ativos relacionados a esses crimes.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649761",
-          "termo_busca": "inteligência artificial",
-          "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:30.190339",
+          "data_deteccao": "2026-12-08T01:25:27.116655",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -178,6 +178,51 @@
       "camara": [
         {
           "fonte": "Câmara dos Deputados",
+          "id": "2661951",
+          "sigla": "PL 6093/2026",
+          "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
+          "termo_busca": "dados pessoais",
+          "termo_na_ementa": false,
+          "data_deteccao": "2026-12-08T01:26:28.149115",
+          "termos_busca": [
+            "dados pessoais"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2660954",
+          "sigla": "PL 6043/2026",
+          "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954",
+          "termo_busca": "dados pessoais",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-08T01:26:28.149184",
+          "termos_busca": [
+            "dados pessoais"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2660535",
+          "sigla": "PL 6014/2026",
+          "ementa": "Dispõe sobre a comunicação ao titular, a reemissão sem custo e a responsabilidade das operadoras de cartões de benefício em caso de incidente de segurança que exponha dados pessoais.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660535",
+          "termo_busca": "dados pessoais",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-08T01:26:28.149199",
+          "termos_busca": [
+            "dados pessoais"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
           "id": "2658843",
           "sigla": "PL 5928/2026",
           "ementa": "Institui normas de proteção do trabalhador frente a decisões automatizadas e à vigilância por sistemas de inteligência artificial nas relações de trabalho, disciplina a dispensa coletiva motivada por automação e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
@@ -186,7 +231,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658843",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:31.698604",
+          "data_deteccao": "2026-12-08T01:26:28.149217",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -201,52 +246,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655580",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:31.698625",
-          "termos_busca": [
-            "dados pessoais"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2655184",
-          "sigla": "PL 5895/2026",
-          "ementa": "INSTITUI O MARCO NACIONAL DE PROTEÇÃO, DEFESA E RECONHECIMENTO DOS TRABALHADORES DO COMÉRCIO E ESTABELECE DIRETRIZES PARA A POLÍTICA NACIONAL DE VALORIZAÇÃO E DESENVOLVIMENTO PROFISSIONAL DA CATEGORIA.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655184",
-          "termo_busca": "dados pessoais",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:31.698639",
-          "termos_busca": [
-            "dados pessoais"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2654170",
-          "sigla": "PL 5864/2026",
-          "ementa": "Veda a criação e o uso comercial de réplicas de voz ou de imagem de pessoa natural geradas por inteligência artificial sem autorização expressa do titular e dispõe sobre os deveres dos provedores de aplicações de internet que disponibilizam modelos de geração de voz ou de imagem.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654170",
-          "termo_busca": "dados pessoais",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:31.698650",
-          "termos_busca": [
-            "dados pessoais"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2652509",
-          "sigla": "PL 5810/2026",
-          "ementa": "Institui a Lei Acesso Íntegro e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o abuso de acesso profissional ou funcional a dados pessoais, estabelecer forma qualificada para sua comercialização, transferência, divulgação ou fornecimento ilícitos, responsabilizar terceiros envolvidos na exploração criminosa dessas informações, prever causas de aumento de pena e dispor sobre a persecução penal.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652509",
-          "termo_busca": "dados pessoais",
-          "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:31.698663",
+          "data_deteccao": "2026-12-08T01:26:28.149226",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -364,7 +364,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358065",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:35.312914",
+          "data_deteccao": "2026-12-08T01:28:30.260431",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -379,7 +379,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337417",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:35.312937",
+          "data_deteccao": "2026-12-08T01:28:30.260458",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -468,21 +468,6 @@
       "camara": [
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2611313",
-          "sigla": "PLP 74/2026",
-          "ementa": "Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611313",
-          "termo_busca": "datacenter",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:38.473026",
-          "termos_busca": [
-            "datacenter"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
           "id": "2602249",
           "sigla": "PLP 23/2026",
           "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico incidente sobre Serviços de Datacenter (CIDE–DataCenter); majora as alíquotas da CSLL, do PIS/Pasep e da Cofins aplicáveis ao setor; revoga benefícios fiscais federais e veda a concessão de novos incentivos destinados à instalação, expansão ou operação de datacenters; e dá outras providências.",
@@ -491,7 +476,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602249",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:38.473049",
+          "data_deteccao": "2026-12-08T01:30:32.756377",
           "termos_busca": [
             "datacenter"
           ]
@@ -506,7 +491,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:38.473059",
+          "data_deteccao": "2026-12-08T01:30:32.756401",
           "termos_busca": [
             "datacenter"
           ]
@@ -521,7 +506,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641048",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:39.199962",
+          "data_deteccao": "2026-12-08T01:31:03.272555",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -536,7 +521,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641047",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:39.199989",
+          "data_deteccao": "2026-12-08T01:31:03.272582",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -561,7 +546,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481",
           "termo_busca": "mercados digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:39.928907",
+          "data_deteccao": "2026-12-08T01:31:33.824777",
           "termos_busca": [
             "mercados digitais"
           ]
@@ -619,7 +604,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621082",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:42.200038",
+          "data_deteccao": "2026-12-08T01:32:34.864689",
           "termos_busca": [
             "minerais críticos",
             "terras raras"
@@ -635,39 +620,9 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447259",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:42.200061",
+          "data_deteccao": "2026-12-08T01:32:34.864715",
           "termos_busca": [
             "minerais críticos"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2631129",
-          "sigla": "PL 2988/2026",
-          "ementa": "Dispõe sobre a participação de estrangeiros em pessoas jurídicas que explorem recursos minerais classificados como críticos e estratégicos e dá outras providências.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631129",
-          "termo_busca": "terras raras",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:42.982091",
-          "termos_busca": [
-            "terras raras"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2618506",
-          "sigla": "PL 1984/2026",
-          "ementa": "Altera o Decreto-Lei nº 227, de 28 de fevereiro de 1967, para estabelecer requisitos específicos para a outorga de direitos minerários relativos a minerais estratégicos, e dá outras providências.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618506",
-          "termo_busca": "terras raras",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:42.982122",
-          "termos_busca": [
-            "terras raras"
           ]
         },
         {
@@ -680,7 +635,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617957",
           "termo_busca": "terras raras",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:42.982139",
+          "data_deteccao": "2026-12-08T01:33:05.389264",
           "termos_busca": [
             "terras raras"
           ]
@@ -705,7 +660,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650116",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:43.933010",
+          "data_deteccao": "2026-12-08T01:33:35.899226",
           "termos_busca": [
             "soberania digital"
           ]
@@ -720,7 +675,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641166",
           "termo_busca": "soberania digital",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:43.933039",
+          "data_deteccao": "2026-12-08T01:33:35.899262",
           "termos_busca": [
             "soberania digital"
           ]
@@ -735,7 +690,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552522",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:43.933051",
+          "data_deteccao": "2026-12-08T01:33:35.899274",
           "termos_busca": [
             "soberania digital"
           ]
@@ -891,22 +846,22 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647289",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:46.145740",
+          "data_deteccao": "2026-12-08T01:35:07.501934",
           "termos_busca": [
             "Mercosul"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2630667",
-          "sigla": "PDL 573/2026",
-          "ementa": "Aprova o texto do Acordo Mercosul de Coprodução Cinematográfica e Audiovisual, assinado em Assunção, em 8 de julho de 2024.",
+          "id": "2642748",
+          "sigla": "PDL 927/2026",
+          "ementa": "Aprova o texto do Acordo-Quadro do MERCOSUL para Reconhecimento de Estudos, Títulos e Diplomas de Ensino Superior Técnico-Profissional, Tecnológico, Artístico e de Formação de Professores e em Educação, assinado em Montevidéu, em 6 de julho de 2022.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630667",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642748",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:46.145759",
+          "data_deteccao": "2026-12-08T01:35:07.501960",
           "termos_busca": [
             "Mercosul"
           ]
@@ -921,22 +876,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620905",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-01T01:14:46.145785",
-          "termos_busca": [
-            "Mercosul"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2324978",
-          "sigla": "PDL 162/2022",
-          "ementa": "Aprova o texto da Decisão do Conselho do Mercado Comum nº 07/2019, aprovada em Santa Fé, em 16 de julho de 2019.",
-          "ano": "2022",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324978",
-          "termo_busca": "Mercosul",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-01T01:14:46.145794",
+          "data_deteccao": "2026-12-08T01:35:07.501971",
           "termos_busca": [
             "Mercosul"
           ]
@@ -1278,19 +1218,27 @@
     }
   },
   "proveniencia": {
-    "coletado_em": "2026-12-01T01:14:19.742949",
+    "coletado_em": "2026-12-08T01:24:54.524347",
     "executor": "github-actions",
-    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/46551678105",
-    "sha256_temas": "a64bc9cc65120c830596f70e910499070e114de9a54f3fd1a069b3bfd18e954d",
+    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/47962304384",
+    "sha256_temas": "ec44ca1d0758fac3f843c058dcaf7df49dc53c536d2761edae486295ba3eab2f",
     "fontes": {
       "senado": {
         "estado": "parcial",
-        "itens_coletados": 23,
-        "temas_herdados_do_snapshot_anterior": []
+        "itens_coletados": 0,
+        "temas_herdados_do_snapshot_anterior": [
+          "acordos_internacionais",
+          "ia",
+          "infraestrutura_digital",
+          "menores",
+          "minerais_criticos",
+          "plataformas",
+          "trabalho_digital"
+        ]
       },
       "camara": {
         "estado": "ativa",
-        "itens_coletados": 30,
+        "itens_coletados": 26,
         "temas_herdados_do_snapshot_anterior": [
           "trabalho_digital"
         ]
@@ -1302,6 +1250,67 @@
       }
     }
   },
-  "novidades_detectadas": [],
-  "total_novidades": 0
+  "novidades_detectadas": [
+    {
+      "tema": "ia",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6093/2026",
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
+      "data_deteccao": "2026-12-08T01:25:27.116584",
+      "chave": "PL 6093/2026",
+      "identidades_novas": [
+        [
+          "PL 6093/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "dados",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6043/2026",
+      "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954",
+      "data_deteccao": "2026-12-08T01:26:28.149184",
+      "chave": "PL 6043/2026",
+      "identidades_novas": [
+        [
+          "PL 6043/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "dados",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6014/2026",
+      "ementa": "Dispõe sobre a comunicação ao titular, a reemissão sem custo e a responsabilidade das operadoras de cartões de benefício em caso de incidente de segurança que exponha dados pessoais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660535",
+      "data_deteccao": "2026-12-08T01:26:28.149199",
+      "chave": "PL 6014/2026",
+      "identidades_novas": [
+        [
+          "PL 6014/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "acordos_internacionais",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PDL 927/2026",
+      "ementa": "Aprova o texto do Acordo-Quadro do MERCOSUL para Reconhecimento de Estudos, Títulos e Diplomas de Ensino Superior Técnico-Profissional, Tecnológico, Artístico e de Formação de Professores e em Educação, assinado em Montevidéu, em 6 de julho de 2022.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642748",
+      "data_deteccao": "2026-12-08T01:35:07.501960",
+      "chave": "PDL 927/2026",
+      "identidades_novas": [
+        [
+          "PDL 927/2026",
+          "camara"
+        ]
+      ]
+    }
+  ],
+  "total_novidades": 4
 }
