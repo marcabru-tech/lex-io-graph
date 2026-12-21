@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-15T09:35:38.417278",
+  "ultima_atualizacao": "2026-12-21T20:51:20.997755",
   "temas": {
     "ia": {
       "termos_monitorados": [
@@ -19,7 +19,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172783",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:42.634721",
+          "data_deteccao": "2026-12-21T20:51:24.768413",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -35,7 +35,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172838",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:42.634840",
+          "data_deteccao": "2026-12-21T20:51:24.768533",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -51,7 +51,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172900",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:42.634953",
+          "data_deteccao": "2026-12-21T20:51:24.768640",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -67,7 +67,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174154",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:42.636746",
+          "data_deteccao": "2026-12-21T20:51:24.770349",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -83,7 +83,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174521",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:42.637417",
+          "data_deteccao": "2026-12-21T20:51:24.770985",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -92,75 +92,75 @@
       "camara": [
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2664830",
-          "sigla": "PL 6255/2026",
-          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+          "id": "2667348",
+          "sigla": "PL 6457/2026",
+          "ementa": "Altera a Lei nº 15.524, de 28 de setembro de 2026, para incluir a cooperação entre especialidades médicas e o uso de tecnologias de apoio ao diagnóstico entre as diretrizes de qualidade da assistência à saúde.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664830",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667348",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:44.224730",
+          "data_deteccao": "2026-12-21T20:51:28.211065",
           "termos_busca": [
             "inteligência artificial"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2663896",
-          "sigla": "PL 6231/2026",
-          "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
+          "id": "2667340",
+          "sigla": "PL 6452/2026",
+          "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos de autonomia tecnológica na utilização de sistemas de inteligência artificial pela administração pública federal.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663896",
-          "termo_busca": "inteligência artificial",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:44.224757",
-          "termos_busca": [
-            "inteligência artificial"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2663718",
-          "sigla": "PL 6224/2026",
-          "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aperfeiçoar a tutela penal da liberdade, da intimidade e da dignidade sexual, inclusive nas hipóteses de prática sem contato físico ou mediante recurso tecnológico, e para reorganizar as causas de aumento de pena dos crimes contra a dignidade sexual.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663718",
-          "termo_busca": "inteligência artificial",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:44.224772",
-          "termos_busca": [
-            "inteligência artificial"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2662550",
-          "sigla": "PL 6143/2026",
-          "ementa": "Estabelece garantias de acesso e de resolução das demandas nos serviços de atendimento ao consumidor e altera a Lei nº 8.078, de 11 de setembro de 1990.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662550",
-          "termo_busca": "inteligência artificial",
-          "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:44.224781",
-          "termos_busca": [
-            "inteligência artificial"
-          ]
-        },
-        {
-          "fonte": "Câmara dos Deputados",
-          "id": "2661951",
-          "sigla": "PL 6093/2026",
-          "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
-          "ano": "2026",
-          "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667340",
           "termo_busca": "inteligência artificial",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:44.224799",
+          "data_deteccao": "2026-12-21T20:51:28.211096",
+          "termos_busca": [
+            "inteligência artificial"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2667339",
+          "sigla": "PL 6451/2026",
+          "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
+          "termo_busca": "inteligência artificial",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-21T20:51:28.211114",
+          "termos_busca": [
+            "inteligência artificial"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2667338",
+          "sigla": "PL 6450/2026",
+          "ementa": "Altera a Lei nº 10.973, de 2 de dezembro de 2004, para estimular o desenvolvimento e a aplicação de inteligência artificial voltados à conservação e ao desenvolvimento sustentável da Amazônia Legal.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667338",
+          "termo_busca": "inteligência artificial",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-21T20:51:28.211128",
+          "termos_busca": [
+            "inteligência artificial"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2667337",
+          "sigla": "PL 6449/2026",
+          "ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, para estabelecer a integração de dados de monitoramento ambiental da Amazônia Legal.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667337",
+          "termo_busca": "inteligência artificial",
+          "termo_na_ementa": false,
+          "data_deteccao": "2026-12-21T20:51:28.211138",
           "termos_busca": [
             "inteligência artificial"
           ]
@@ -174,79 +174,112 @@
         "LGPD",
         "privacidade"
       ],
-      "senado": [],
+      "senado": [
+        {
+          "fonte": "Senado Federal",
+          "id": "176998",
+          "sigla": "PL 6289/2026",
+          "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para disciplinar a portabilidade de dados pessoais de saúde.",
+          "ano": "2026",
+          "status": "Apresentada em 2026-12-15",
+          "autor": "Senadora Soraya Thronicke (PSB/MS)",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176998",
+          "termo_busca": "dados pessoais",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-21T20:51:29.101672",
+          "termos_busca": [
+            "dados pessoais"
+          ]
+        },
+        {
+          "fonte": "Senado Federal",
+          "id": "177018",
+          "sigla": "PL 6301/2026",
+          "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para incluir representante do Conselho Federal da Ordem dos Advogados do Brasil no Conselho Nacional de Proteção de Dados Pessoais e da Privacidade.",
+          "ano": "2026",
+          "status": "Apresentada em 2026-12-15",
+          "autor": "Senadora Soraya Thronicke (PSB/MS)",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177018",
+          "termo_busca": "dados pessoais",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-21T20:51:29.101841",
+          "termos_busca": [
+            "dados pessoais"
+          ]
+        }
+      ],
       "camara": [
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2664981",
-          "sigla": "PL 6264/2026",
-          "ementa": "Dispõe sobre a obrigatoriedade da realização de exames psiquiátricos e psicológicos para ingresso nos órgãos de segurança pública e de avaliações periódicas durante o exercício das atividades de segurança pública, com vistas à promoção, à preservação e ao acompanhamento da saúde mental dos profissionais e à segurança da sociedade.",
+          "id": "2667839",
+          "sigla": "PL 6542/2026",
+          "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 – Lei de Diretrizes e Bases da Educação Nacional, para assegurar a preparação antecipada das redes públicas de ensino para o atendimento das necessidades educacionais dos estudantes que integram o público da educação especial no ato da matrícula, e dá outras providências.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664981",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667839",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:45.657436",
+          "data_deteccao": "2026-12-21T20:51:29.975144",
           "termos_busca": [
             "dados pessoais"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2664830",
-          "sigla": "PL 6255/2026",
-          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+          "id": "2667837",
+          "sigla": "PL 6540/2026",
+          "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 – Lei Orgânica da Saúde, e a Lei nº 13.146, de 6 de julho de 2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência, para instituir o Perfil de Acessibilidade em Saúde e assegurar o registro e o uso seguro de informações necessárias ao atendimento acessível das pessoas com deficiência, e dá outras providências.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664830",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667837",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:45.657457",
+          "data_deteccao": "2026-12-21T20:51:29.975170",
           "termos_busca": [
             "dados pessoais"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2664812",
-          "sigla": "PL 6252/2026",
-          "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
+          "id": "2667836",
+          "sigla": "PL 6539/2026",
+          "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 – Lei Orgânica da Saúde, e a Lei nº 9.656, de 3 de junho de 1998, para assegurar acessibilidade, comunicação adequada e tempo assistencial compatível com as necessidades das pessoas com deficiência na prestação de serviços de telessaúde, e dá outras providências.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664812",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667836",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:45.657468",
+          "data_deteccao": "2026-12-21T20:51:29.975183",
           "termos_busca": [
             "dados pessoais"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2662897",
-          "sigla": "PL 6175/2026",
-          "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos e prazos para a transição à criptografia pós-quântica nos serviços públicos digitais federais.",
+          "id": "2667342",
+          "sigla": "PL 6454/2026",
+          "ementa": "Institui a Política Nacional de Proteção Clínica Integrada e Prevenção de Eventos Críticos Autoimunes – ImunoProtege Brasil, destinada às pessoas com lúpus eritematoso sistêmico, síndrome de Evans e síndrome antifosfolípide, estabelece garantias de segurança diagnóstica e terapêutica, institui instrumentos de identificação de riscos clínicos complexos e dispõe sobre a continuidade assistencial e a prevenção de complicações potencialmente fatais.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662897",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667342",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:45.657506",
+          "data_deteccao": "2026-12-21T20:51:29.975198",
           "termos_busca": [
             "dados pessoais"
           ]
         },
         {
           "fonte": "Câmara dos Deputados",
-          "id": "2662549",
-          "sigla": "PL 6142/2026",
-          "ementa": "Dispõe sobre a resposta escrita e individualizada às manifestações recebidas por ouvidorias públicas e privadas e altera as Leis nº 13.460, de 26 de junho de 2017, e nº 8.078, de 11 de setembro de 1990.",
+          "id": "2667340",
+          "sigla": "PL 6452/2026",
+          "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos de autonomia tecnológica na utilização de sistemas de inteligência artificial pela administração pública federal.",
           "ano": "2026",
           "status": "Em tramitação",
-          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662549",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667340",
           "termo_busca": "dados pessoais",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:45.657521",
+          "data_deteccao": "2026-12-21T20:51:29.975207",
           "termos_busca": [
             "dados pessoais"
           ]
@@ -272,7 +305,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173870",
           "termo_busca": "criança adolescente digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:46.461890",
+          "data_deteccao": "2026-12-21T20:51:30.698759",
           "termos_busca": [
             "criança adolescente digital"
           ]
@@ -288,7 +321,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985",
           "termo_busca": "criança adolescente digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:46.465398",
+          "data_deteccao": "2026-12-21T20:51:30.702564",
           "termos_busca": [
             "criança adolescente digital"
           ]
@@ -315,7 +348,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173290",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:47.859773",
+          "data_deteccao": "2026-12-21T20:51:32.110849",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -331,7 +364,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175170",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:47.862654",
+          "data_deteccao": "2026-12-21T20:51:32.113622",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -347,7 +380,23 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175660",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:47.863516",
+          "data_deteccao": "2026-12-21T20:51:32.114490",
+          "termos_busca": [
+            "plataformas digitais"
+          ]
+        },
+        {
+          "fonte": "Senado Federal",
+          "id": "176961",
+          "sigla": "PL 6274/2026",
+          "ementa": "Dispõe sobre a remuneração mínima devida aos profissionais de Psicologia pelos atendimentos prestados a beneficiários de planos privados de assistência à saúde e a usuários de plataformas digitais de intermediação de serviços psicológicos.",
+          "ano": "2026",
+          "status": "Apresentada em 2026-12-15",
+          "autor": "Comissão de Direitos Humanos e Legislação Participativa",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176961",
+          "termo_busca": "plataformas digitais",
+          "termo_na_ementa": true,
+          "data_deteccao": "2026-12-21T20:51:32.116495",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -364,7 +413,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358065",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:48.650281",
+          "data_deteccao": "2026-12-21T20:51:32.962427",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -379,7 +428,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337417",
           "termo_busca": "plataformas digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:48.650304",
+          "data_deteccao": "2026-12-21T20:51:32.962451",
           "termos_busca": [
             "plataformas digitais"
           ]
@@ -405,7 +454,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175660",
           "termo_busca": "plataformas de trabalho",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:50.304315",
+          "data_deteccao": "2026-12-21T20:51:34.656292",
           "termos_busca": [
             "plataformas de trabalho"
           ]
@@ -443,7 +492,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172786",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:51.047644",
+          "data_deteccao": "2026-12-21T20:51:35.381865",
           "termos_busca": [
             "datacenter"
           ]
@@ -459,7 +508,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175732",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:51.052083",
+          "data_deteccao": "2026-12-21T20:51:35.386149",
           "termos_busca": [
             "datacenter"
           ]
@@ -476,7 +525,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602249",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:51.809837",
+          "data_deteccao": "2026-12-21T20:51:36.128108",
           "termos_busca": [
             "datacenter"
           ]
@@ -491,7 +540,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
           "termo_busca": "datacenter",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:51.809856",
+          "data_deteccao": "2026-12-21T20:51:36.128130",
           "termos_busca": [
             "datacenter"
           ]
@@ -506,7 +555,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641048",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:52.585313",
+          "data_deteccao": "2026-12-21T20:51:37.013491",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -521,7 +570,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641047",
           "termo_busca": "computação em nuvem",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:52.585339",
+          "data_deteccao": "2026-12-21T20:51:37.013523",
           "termos_busca": [
             "computação em nuvem"
           ]
@@ -546,7 +595,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481",
           "termo_busca": "mercados digitais",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:53.427253",
+          "data_deteccao": "2026-12-21T20:51:37.761888",
           "termos_busca": [
             "mercados digitais"
           ]
@@ -571,7 +620,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174566",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:54.110522",
+          "data_deteccao": "2026-12-21T20:51:38.326545",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -587,7 +636,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175446",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:54.111912",
+          "data_deteccao": "2026-12-21T20:51:38.327875",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -604,7 +653,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621082",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:54.901803",
+          "data_deteccao": "2026-12-21T20:51:39.285339",
           "termos_busca": [
             "minerais críticos",
             "terras raras"
@@ -620,7 +669,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447259",
           "termo_busca": "minerais críticos",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:54.901825",
+          "data_deteccao": "2026-12-21T20:51:39.285361",
           "termos_busca": [
             "minerais críticos"
           ]
@@ -635,7 +684,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617957",
           "termo_busca": "terras raras",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:55.641923",
+          "data_deteccao": "2026-12-21T20:51:39.841575",
           "termos_busca": [
             "terras raras"
           ]
@@ -660,7 +709,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650116",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:56.503164",
+          "data_deteccao": "2026-12-21T20:51:40.688274",
           "termos_busca": [
             "soberania digital"
           ]
@@ -675,7 +724,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641166",
           "termo_busca": "soberania digital",
           "termo_na_ementa": false,
-          "data_deteccao": "2026-12-15T09:35:56.503191",
+          "data_deteccao": "2026-12-21T20:51:40.688300",
           "termos_busca": [
             "soberania digital"
           ]
@@ -690,7 +739,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552522",
           "termo_busca": "soberania digital",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:56.503201",
+          "data_deteccao": "2026-12-21T20:51:40.688310",
           "termos_busca": [
             "soberania digital"
           ]
@@ -715,7 +764,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172821",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.207405",
+          "data_deteccao": "2026-12-21T20:51:41.520073",
           "termos_busca": [
             "aprova o texto do acordo",
             "Mercosul"
@@ -732,7 +781,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172822",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.207429",
+          "data_deteccao": "2026-12-21T20:51:41.520099",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -748,7 +797,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172823",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.207440",
+          "data_deteccao": "2026-12-21T20:51:41.520110",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -764,7 +813,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174513",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.209995",
+          "data_deteccao": "2026-12-21T20:51:41.522557",
           "termos_busca": [
             "aprova o texto do acordo"
           ]
@@ -780,7 +829,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174726",
           "termo_busca": "aprova o texto do acordo",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.210329",
+          "data_deteccao": "2026-12-21T20:51:41.522902",
           "termos_busca": [
             "aprova o texto do acordo",
             "Mercosul"
@@ -797,7 +846,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173375",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.946049",
+          "data_deteccao": "2026-12-21T20:51:42.091181",
           "termos_busca": [
             "Mercosul"
           ]
@@ -813,7 +862,7 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174727",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.947938",
+          "data_deteccao": "2026-12-21T20:51:42.092999",
           "termos_busca": [
             "Mercosul"
           ]
@@ -829,13 +878,28 @@
           "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174759",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:57.947954",
+          "data_deteccao": "2026-12-21T20:51:42.093014",
           "termos_busca": [
             "Mercosul"
           ]
         }
       ],
       "camara": [
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2666899",
+          "sigla": "PL 6362/2026",
+          "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, o Decreto-Lei nº 1.804, de 3 de setembro de 1980, e a Lei nº 9.019, de 30 de março de 1995, para dispor sobre a informação aduaneira e a divulgação de estatísticas das remessas internacionais, a responsabilidade da empresa de comércio eletrônico, a inclusão da migração de consumo para canais irregulares na avaliação do regime de tributação simplificada, a admissão de bens nesse regime, o limite anual de importações por pessoa física e a aplicação de direitos antidumping e compensatórios às remessas internacionais.",
+          "ano": "2026",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666899",
+          "termo_busca": "Mercosul",
+          "termo_na_ementa": false,
+          "data_deteccao": "2026-12-21T20:51:42.802454",
+          "termos_busca": [
+            "Mercosul"
+          ]
+        },
         {
           "fonte": "Câmara dos Deputados",
           "id": "2647289",
@@ -846,7 +910,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647289",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:58.739993",
+          "data_deteccao": "2026-12-21T20:51:42.802480",
           "termos_busca": [
             "Mercosul"
           ]
@@ -861,7 +925,7 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642748",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:58.740013",
+          "data_deteccao": "2026-12-21T20:51:42.802490",
           "termos_busca": [
             "Mercosul"
           ]
@@ -876,7 +940,22 @@
           "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620905",
           "termo_busca": "Mercosul",
           "termo_na_ementa": true,
-          "data_deteccao": "2026-12-15T09:35:58.740023",
+          "data_deteccao": "2026-12-21T20:51:42.802500",
+          "termos_busca": [
+            "Mercosul"
+          ]
+        },
+        {
+          "fonte": "Câmara dos Deputados",
+          "id": "2084632",
+          "sigla": "PL 5302/2016",
+          "ementa": "Alterar os dispositivos legais da Lei 9.503, de 23 de setembro de 1997, que tratam da identificação dos veículos.",
+          "ano": "2016",
+          "status": "Em tramitação",
+          "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2084632",
+          "termo_busca": "Mercosul",
+          "termo_na_ementa": false,
+          "data_deteccao": "2026-12-21T20:51:42.802509",
           "termos_busca": [
             "Mercosul"
           ]
@@ -1218,19 +1297,19 @@
     }
   },
   "proveniencia": {
-    "coletado_em": "2026-12-15T09:35:38.417278",
+    "coletado_em": "2026-12-21T20:51:20.997755",
     "executor": "github-actions",
-    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/49509272007",
-    "sha256_temas": "e065c3229737b19aac42d66e31d92acefaefbb63b6c5d53196377bdd58405736",
+    "execucao_url": "https://github.com/marcabru-tech/lex-io-graph/actions/runs/50896211018",
+    "sha256_temas": "4f9a951ce7469e581d576e54843e801718d3b767e085768b61d82730792bea47",
     "fontes": {
       "senado": {
         "estado": "parcial",
-        "itens_coletados": 23,
+        "itens_coletados": 26,
         "temas_herdados_do_snapshot_anterior": []
       },
       "camara": {
         "estado": "ativa",
-        "itens_coletados": 26,
+        "itens_coletados": 28,
         "temas_herdados_do_snapshot_anterior": [
           "trabalho_digital"
         ]
@@ -1242,6 +1321,97 @@
       }
     }
   },
-  "novidades_detectadas": [],
-  "total_novidades": 0
+  "novidades_detectadas": [
+    {
+      "tema": "ia",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6452/2026",
+      "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos de autonomia tecnológica na utilização de sistemas de inteligência artificial pela administração pública federal.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667340",
+      "data_deteccao": "2026-12-21T20:51:28.211096",
+      "chave": "PL 6452/2026",
+      "identidades_novas": [
+        [
+          "PL 6452/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "ia",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6451/2026",
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
+      "data_deteccao": "2026-12-21T20:51:28.211114",
+      "chave": "PL 6451/2026",
+      "identidades_novas": [
+        [
+          "PL 6451/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "ia",
+      "fonte": "Câmara dos Deputados",
+      "sigla": "PL 6450/2026",
+      "ementa": "Altera a Lei nº 10.973, de 2 de dezembro de 2004, para estimular o desenvolvimento e a aplicação de inteligência artificial voltados à conservação e ao desenvolvimento sustentável da Amazônia Legal.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667338",
+      "data_deteccao": "2026-12-21T20:51:28.211128",
+      "chave": "PL 6450/2026",
+      "identidades_novas": [
+        [
+          "PL 6450/2026",
+          "camara"
+        ]
+      ]
+    },
+    {
+      "tema": "dados",
+      "fonte": "Senado Federal",
+      "sigla": "PL 6289/2026",
+      "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para disciplinar a portabilidade de dados pessoais de saúde.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176998",
+      "data_deteccao": "2026-12-21T20:51:29.101672",
+      "chave": "PL 6289/2026",
+      "identidades_novas": [
+        [
+          "PL 6289/2026",
+          "senado"
+        ]
+      ]
+    },
+    {
+      "tema": "dados",
+      "fonte": "Senado Federal",
+      "sigla": "PL 6301/2026",
+      "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para incluir representante do Conselho Federal da Ordem dos Advogados do Brasil no Conselho Nacional de Proteção de Dados Pessoais e da Privacidade.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177018",
+      "data_deteccao": "2026-12-21T20:51:29.101841",
+      "chave": "PL 6301/2026",
+      "identidades_novas": [
+        [
+          "PL 6301/2026",
+          "senado"
+        ]
+      ]
+    },
+    {
+      "tema": "plataformas",
+      "fonte": "Senado Federal",
+      "sigla": "PL 6274/2026",
+      "ementa": "Dispõe sobre a remuneração mínima devida aos profissionais de Psicologia pelos atendimentos prestados a beneficiários de planos privados de assistência à saúde e a usuários de plataformas digitais de intermediação de serviços psicológicos.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176961",
+      "data_deteccao": "2026-12-21T20:51:32.116495",
+      "chave": "PL 6274/2026",
+      "identidades_novas": [
+        [
+          "PL 6274/2026",
+          "senado"
+        ]
+      ]
+    }
+  ],
+  "total_novidades": 6
 }
